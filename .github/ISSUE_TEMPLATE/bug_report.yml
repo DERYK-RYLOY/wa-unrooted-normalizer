@@ -1,0 +1,47 @@
+---
+name: Bug report
+about: Something in WhatsApp Unrooted Normalizer isn't working
+title: "[bug] "
+labels: bug
+---
+
+## What happened
+
+<!-- What went wrong, and what did you expect instead? -->
+
+## Device & software
+
+- Device model:
+- Android version / ROM:
+- Magisk version:
+- WhatsApp version and package (`com.whatsapp` or `com.whatsapp.w4b`):
+- Module version (from Magisk module card):
+
+## Diagnostics
+
+Run the doctor and paste the output (redact phone numbers, serials, and account info):
+
+```sh
+su -c sh /data/adb/modules/wa_unrooted/wa_doctor.sh
+```
+
+```
+<paste here>
+```
+
+## Logs (optional)
+
+```sh
+su -c 'logcat -d -s PIF WA_Unrooted | tail -n 80'
+```
+
+```
+<paste here>
+```
+
+## Steps tried
+
+- [ ] Rebooted after install
+- [ ] Ran the Action button fingerprint refresh
+- [ ] Checked DenyList is enforced
+- [ ] Checked TROUBLESHOOTING.md

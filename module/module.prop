@@ -1,0 +1,6 @@
+id=wa_unrooted
+name=WhatsApp Unrooted Normalizer
+version=v1.1.0 (PIF Fork v19)
+versionCode=11000
+author=WA Unrooted Normalizer contributors | PIF Fork by osm0sis & chiteroman
+description=Keeps WhatsApp working on rooted phones without touching your root: Zygisk + DenyList isolation for WhatsApp only, boot-state spoofing, and the PIF Fork fingerprint engine (GPL-3.0). Reboot after install.

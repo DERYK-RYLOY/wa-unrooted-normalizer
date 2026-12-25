@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Install guide
+    url: https://github.com/DERYK-RYLOY/wa-unrooted-normalizer/blob/main/docs/INSTALL.md
+    about: Step-by-step installation and upgrade instructions
+  - name: Troubleshooting
+    url: https://github.com/DERYK-RYLOY/wa-unrooted-normalizer/blob/main/docs/TROUBLESHOOTING.md
+    about: Common warnings and fixes before filing a bug
+  - name: FAQ
+    url: https://github.com/DERYK-RYLOY/wa-unrooted-normalizer/blob/main/docs/FAQ.md
+    about: Answers about root, Play Integrity limits, and safety
